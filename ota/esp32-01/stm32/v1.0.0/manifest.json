@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "target": "stm32",
+  "size": 4752,
+  "chunk_size": 16384,
+  "total_chunks": 1,
+  "header_size": 20,
+  "trailer_size": 4,
+  "magic": "0x4F544132",
+  "chunks": [
+    "chunk_0000.bin"
+  ],
+  "sha256": "544bdf05be7f4c118459ca6761128a66f4657e84cc0efcb9c4e3f86872218c34",
+  "fw_version_hex": "0x01000000",
+  "fw_header_crc32": "0xFFFFFFFF"
+}
