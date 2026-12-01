@@ -10,7 +10,7 @@
   "chunks": [
     "chunk_0000.bin"
   ],
-  "sha256": "544bdf05be7f4c118459ca6761128a66f4657e84cc0efcb9c4e3f86872218c34",
+  "sha256": "5487dba63b721e49d2b66806741f90664012413cb66dae157549280fd6490223",
   "fw_version_hex": "0x01000000",
-  "fw_header_crc32": "0xFFFFFFFF"
+  "fw_header_crc32": "0xFD9EFA9D"
 }
