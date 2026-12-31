@@ -1,0 +1,68 @@
+{
+  "format": "OTA2",
+  "target": "node1",
+  "version": "2.0.0",
+  "size": 4716,
+  "sha256": "1f4b73a801ac10685452fe7169019426a1ed59cdc86085f5fc1ee050b85aea2f",
+  "chunk_size": 16384,
+  "total_chunks": 1,
+  "estimated_ota_time_s": 18.56,
+  "estimated_profiles": {
+    "good_sf7_bw125_cr45": {
+      "sf": 7,
+      "bw_hz": 125000,
+      "cr": 1,
+      "frame_len": 155,
+      "toa_ms": 251.14,
+      "chunk_interval_ms": 352,
+      "num_chunks": 34,
+      "gw_download_s": 0.49,
+      "prep_phase_s": 2.8,
+      "flash_erase_s": 0.8,
+      "lora_transfer_s": 11.97,
+      "verify_reboot_s": 2.5,
+      "total_s": 18.56
+    },
+    "moderate_sf8_bw125_cr46": {
+      "sf": 8,
+      "bw_hz": 125000,
+      "cr": 2,
+      "frame_len": 155,
+      "toa_ms": 532.99,
+      "chunk_interval_ms": 747,
+      "num_chunks": 34,
+      "gw_download_s": 0.49,
+      "prep_phase_s": 4.0,
+      "flash_erase_s": 0.8,
+      "lora_transfer_s": 25.4,
+      "verify_reboot_s": 2.5,
+      "total_s": 33.19
+    },
+    "noisy_sf9_bw62k5_cr48": {
+      "sf": 9,
+      "bw_hz": 62500,
+      "cr": 4,
+      "frame_len": 155,
+      "toa_ms": 2459.65,
+      "chunk_interval_ms": 3444,
+      "num_chunks": 34,
+      "gw_download_s": 0.49,
+      "prep_phase_s": 4.0,
+      "flash_erase_s": 0.8,
+      "lora_transfer_s": 117.1,
+      "verify_reboot_s": 2.5,
+      "total_s": 124.89
+    }
+  },
+  "created_at": 1798689162,
+  "chunks": [
+    {
+      "id": 0,
+      "file": "chunk_0000.bin",
+      "offset": 0,
+      "length": 4716,
+      "chunk_bytes": 4740,
+      "crc32": "0x6E559883"
+    }
+  ]
+}
