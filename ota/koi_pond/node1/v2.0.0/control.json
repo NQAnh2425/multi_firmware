@@ -1,0 +1,14 @@
+{
+  "cmd": "ota_start",
+  "device_id": "gateway1",
+  "target": "node1",
+  "version": "2.0.0",
+  "base_url": "https://raw.githubusercontent.com/NQAnh2425/multi_firmware/main/ota/koi_pond/node1/v2.0.0",
+  "manifest_url": "https://raw.githubusercontent.com/NQAnh2425/multi_firmware/main/ota/koi_pond/node1/v2.0.0/manifest.json",
+  "total_chunks": 1,
+  "chunk_size": 16384,
+  "size": 4716,
+  "sha256": "1f4b73a801ac10685452fe7169019426a1ed59cdc86085f5fc1ee050b85aea2f",
+  "estimated_ota_time_s": 18.56,
+  "ts": 1798689162129
+}
